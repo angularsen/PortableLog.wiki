@@ -3,9 +3,14 @@ PortableLog v2
 
 Portable logging interface and adapters for the most common logging implementations. Heavily based on [common-logging](https://github.com/net-commons/common-logging), but with a couple of improvements:
 * Move exception parameter first, better readability
-* Add [[CallingMemberName]](http://msdn.microsoft.com/en-us/library/system.runtime.compilerservices.callermembernameattribute%28v=vs.110%29.aspx) to inject the method name
+* Add [CallingMemberName](http://msdn.microsoft.com/en-us/library/system.runtime.compilerservices.callermembernameattribute%28v=vs.110%29.aspx) to auto-inject the method name
 * [PortableLog.Core nuget](https://www.nuget.org/packages/PortableLog.Core) with ILog, ILogFactory and a NoOpLogger to pass in to log producers, such as the portable view models of a cross-platform app
 * [PortableLog.NLog nuget](https://www.nuget.org/packages/PortableLog.NLog) with NLogFactory and NLogLogger adapter, to hook up in WPF, WinForms and WinStore. To my knowledge NLog does not yet work with Xamarin for iOS and Android, but adapters for other logging frameworks can easily be added. Pull requests are welcome.
+
+Log Adapters
+==
+* NLogLogger (PortableLog.NLog nuget)
+* NoOpLogger (does nothing)
 
 Example
 ==
